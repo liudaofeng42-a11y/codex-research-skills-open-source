@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publication Figure QC"
+  short_description: "QC journal figure exports and sources."
+  default_prompt: "Audit or generate publication-oriented figure outputs with source data, export checks, visual QC, and a concise figure report."

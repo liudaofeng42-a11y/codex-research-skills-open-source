@@ -1,0 +1,4 @@
+interface:
+  display_name: "Submission Manuscript QA"
+  short_description: "QA manuscripts before journal submission."
+  default_prompt: "Run a submission-readiness QA pass on the manuscript, references, figures, fonts, layout, and generated PDF without changing scientific results."

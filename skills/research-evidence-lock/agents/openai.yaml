@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Evidence Lock"
+  short_description: "Lock current research evidence chains."
+  default_prompt: "Audit this research workspace and produce a current-truth evidence lock manifest without modifying source data."
